@@ -192,3 +192,4 @@ postman/           colección de pruebas de la API
 8. **Documentación:** agregue el recurso a `docs/api-rest.md` y regenere el Javadoc con `.\mvnw.cmd javadoc:javadoc`.
 
 Al arrancar, Hibernate valida que la entidad coincida con la tabla (`ddl-auto=validate`). Si no coinciden, la aplicación no inicia e indica qué columna difiere.
+Prueba de contribución de Kriss.
